@@ -7,9 +7,20 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
-  --font-heading: var(--font-sans);
+  --font-sans: var(--font-helvetica-neue), "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --font-serif: var(--font-times-now), "Times New Roman", Times, serif;
+  --font-display: var(--font-times-now), "Times New Roman", Times, serif;
+
+  /* AP brand colors */
+  --color-ap-brand: var(--ap-brand);
+  --color-ap-brand-green: var(--ap-brand-green);
+  --color-ap-enrichment: var(--ap-enrichment);
+  --color-ap-white-gold: var(--ap-white-gold);
+  --color-ap-light-beige: var(--ap-light-beige);
+  --color-ap-beige: var(--ap-beige);
+  --color-ap-footer: var(--ap-footer);
+
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -18,15 +29,9 @@
   --color-sidebar-primary: var(--sidebar-primary);
   --color-sidebar-foreground: var(--sidebar-foreground);
   --color-sidebar: var(--sidebar);
-  --color-chart-5: var(--chart-5);
-  --color-chart-4: var(--chart-4);
-  --color-chart-3: var(--chart-3);
-  --color-chart-2: var(--chart-2);
-  --color-chart-1: var(--chart-1);
   --color-ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
-  --color-destructive: var(--destructive);
   --color-accent-foreground: var(--accent-foreground);
   --color-accent: var(--accent);
   --color-muted-foreground: var(--muted-foreground);
@@ -43,88 +48,164 @@
   --radius-md: calc(var(--radius) * 0.8);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) * 1.4);
-  --radius-2xl: calc(var(--radius) * 1.8);
-  --radius-3xl: calc(var(--radius) * 2.2);
-  --radius-4xl: calc(var(--radius) * 2.6);
 }
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
-}
+  /* ── AP brand colors ─────────────────────────── */
+  --ap-brand: #02291f;
+  --ap-brand-green: #456148;
+  --ap-enrichment: #31663a;
+  --ap-white-gold: #c9b586;
+  --ap-light-beige: #f6f5f3;
+  --ap-beige: #e7e4df;
+  --ap-footer: #2b4f4f;
+  --ap-grey-1: #c4c4c4;
+  --ap-grey-2: #818181;
+  --ap-grey-3: #757575;
+  --ap-grey-5: #656565;
+  --ap-grey-8: #eeeeee;
+  --ap-gunsmoke: #8b8c8c;
+  --ap-boulder: #757575;
+  --ap-black: #000000;
+  --ap-white: #ffffff;
 
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+  /* ── Letter spacing ──────────────────────────── */
+  --ls-lg: 0.2em;
+  --ls-md: 0.15em;
+  --ls-sm: 0.05em;
+
+  /* ── Layout ──────────────────────────────────── */
+  --header-height: 120px;
+  --container-pad-x: 5vw;
+
+  /* ── Radii ───────────────────────────────────── */
+  --r-2xs: 4px;
+  --r-xs: 8px;
+  --r-sm: 12px;
+  --r-md: 16px;
+  --r-lg: 24px;
+  --r-xl: 32px;
+  --r-2xl: 56px;
+
+  /* ── shadcn tokens (mapped) ──────────────────── */
+  --background: 255 255 255;
+  --foreground: 2 41 31;
+  --card: 255 255 255;
+  --card-foreground: 2 41 31;
+  --popover: 255 255 255;
+  --popover-foreground: 2 41 31;
+  --primary: 2 41 31;
+  --primary-foreground: 255 255 255;
+  --secondary: 246 245 243;
+  --secondary-foreground: 2 41 31;
+  --muted: 246 245 243;
+  --muted-foreground: 117 117 117;
+  --accent: 201 181 134;
+  --accent-foreground: 2 41 31;
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: 196 196 196;
+  --input: 196 196 196;
+  --ring: 49 102 58;
+  --radius: 0.25rem;
+  --sidebar: 246 245 243;
+  --sidebar-foreground: 2 41 31;
+  --sidebar-primary: 2 41 31;
+  --sidebar-primary-foreground: 255 255 255;
+  --sidebar-accent: 231 228 223;
+  --sidebar-accent-foreground: 2 41 31;
+  --sidebar-border: 196 196 196;
+  --sidebar-ring: 49 102 58;
 }
 
 @layer base {
   * {
     @apply border-border outline-ring/50;
-  }
-  body {
-    @apply bg-background text-foreground;
+    box-sizing: border-box;
   }
   html {
-    @apply font-sans;
+    font-family: var(--font-helvetica-neue), "Helvetica Neue", Helvetica, Arial, sans-serif;
+    scroll-behavior: smooth;
   }
+  body {
+    background-color: var(--ap-white);
+    color: var(--ap-brand);
+    font-family: var(--font-helvetica-neue), "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: 300;
+    line-height: 1.49;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* AP eyebrow / label uppercase letterspaced */
+  .ap-eyebrow {
+    font-family: var(--font-helvetica-neue), Helvetica, Arial, sans-serif;
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    line-height: 1.4;
+  }
+
+  /* Display headlines: Times Now italic */
+  .ap-display {
+    font-family: var(--font-times-now), "Times New Roman", Times, serif;
+    font-style: italic;
+    font-weight: 200;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+  }
+
+  /* AP outlined pill button */
+  .ap-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid currentColor;
+    border-radius: 9999px;
+    padding: 0.875rem 1.75rem;
+    font-family: var(--font-helvetica-neue), Helvetica, Arial, sans-serif;
+    font-size: 0.8125rem;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    background: transparent;
+    color: inherit;
+  }
+  .ap-pill:hover {
+    background-color: currentColor;
+  }
+  .ap-pill:hover > * {
+    color: var(--ap-brand);
+  }
+  .ap-pill > span {
+    transition: color 0.3s ease;
+  }
+  .ap-pill-light:hover > span { color: var(--ap-brand); }
+  .ap-pill-dark:hover > span { color: var(--ap-white); }
+
+  /* Discover-link with arrow underline */
+  .ap-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8125rem;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: inherit;
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 4px;
+    transition: opacity 0.2s ease;
+  }
+  .ap-link:hover { opacity: 0.7; }
+
+  /* Hide scrollbar utility for carousels */
+  .scrollbar-hide { scrollbar-width: none; }
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
 }
